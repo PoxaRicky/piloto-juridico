@@ -4,7 +4,6 @@
 
 # Piloto Jurídico
 
-****
 
 Gestão para escritórios de advocacia: prazos, processos, clientes, WhatsApp, agenda, financeiro, equipe, documentos e site do escritório num lugar só.
 
