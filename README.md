@@ -4,7 +4,7 @@
 
 # Piloto Jurídico
 
-**by Adv Henrique Campos**
+****
 
 Gestão para escritórios de advocacia: prazos, processos, clientes, WhatsApp, agenda, financeiro, equipe, documentos e site do escritório num lugar só.
 
@@ -30,9 +30,9 @@ Para testar no seu computador. Precisa só do **Node.js 24+**: não precisa de P
 ```bash
 git clone <URL_DO_REPOSITORIO_PILOTO_JURIDICO>
 cd <PASTA_DO_REPOSITORIO>/api && npm ci && cp .env.example .env
-npm run banco-local        # terminal 1: banco local em arquivo
-npm start                  # terminal 2: API em http://127.0.0.1:3000
-cd ../painel && npm ci && npm run dev   # terminal 3: painel em http://127.0.0.1:5173
+npm run banco-local # terminal 1: banco local em arquivo
+npm start # terminal 2: API em http://127.0.0.1:3000
+cd ../painel && npm ci && npm run dev # terminal 3: painel em http://127.0.0.1:5173
 ```
 
 Antes do `npm start`, preencha no `api/.env` as duas linhas do banco local:
@@ -51,23 +51,23 @@ HTTPS, siga o **[INSTALAR.md](./INSTALAR.md)**.
 - **11/12/2026 · Instalação no servidor sobe de primeira e aviso claro no WhatsApp não oficial.** O `INSTALAR.md` agora cria o usuário do banco com `BYPASSRLS` (sem ele a API recusava as migrações na primeira subida), protege o `.env`, liga o modo produção com `RITO_URL_PUBLICA` e põe cabeçalhos de segurança no Caddy. No painel, os provedores de WhatsApp não oficiais avisam que o número pode ser bloqueado, recomendam a API oficial da Meta e deixam claro que o Rito não se responsabiliza pelo uso indevido do WhatsApp. Feito por [@mongarde_](https://x.com/mongarde_), a partir do relato de [marceloceccon](https://github.com/marceloceccon).
 - **10/12/2026 · Melhorias de leitura, celular e site do escritório.** Corrige contraste da bolha de resposta do WhatsApp no modo noturno, sobreposição do cartão de audiências do Radar no celular, acessibilidade do modal da Agenda e preservação de `?conta=` na política de privacidade da landing. Feito por [@lucashfelix47](https://x.com/lucashfelix47).
 - **10/12/2026 · Assistente Virtual no WhatsApp.** Atende quem ainda não é cliente: lê e entende cada mensagem antes de
-  responder, nunca pergunta o que a pessoa já contou, pede os documentos do caso, classifica o contato e marca a reunião
-  inicial. Não fala de preço nem opina sobre o caso, e passa para a equipe na hora em caso de urgência (agressão, prisão,
-  audiência marcada). Vem **desligado**: ligue no botão **Ligar assistente**, na tela do WhatsApp. Feito pelo
-  [@mastof](https://github.com/mastof). Saiu também o guia de instalação no servidor ([INSTALAR.md](./INSTALAR.md)) e o
-  Rito passou para o Node.js 24.
+ responder, nunca pergunta o que a pessoa já contou, pede os documentos do caso, classifica o contato e marca a reunião
+ inicial. Não fala de preço nem opina sobre o caso, e passa para a equipe na hora em caso de urgência (agressão, prisão,
+ audiência marcada). Vem **desligado**: ligue no botão **Ligar assistente**, na tela do WhatsApp. Feito pelo
+ [@mastof](https://github.com/mastof). Saiu também o guia de instalação no servidor ([INSTALAR.md](./INSTALAR.md)) e o
+ Rito passou para o Node.js 24.
 - **09/12/2026 · Rito v1.** Painel novo com o Radar na entrada, WhatsApp por setores com vários números, cargos com
-  permissão por módulo, chat da equipe, notificações, site do escritório editado pelo painel, entrada com passo a passo
-  para criar o escritório, página Pedágio e licença MIT.
+ permissão por módulo, chat da equipe, notificações, site do escritório editado pelo painel, entrada com passo a passo
+ para criar o escritório, página Pedágio e licença MIT.
 - **08/12/2026 · A galera entrou.** Backup cifrado do banco e dos documentos, com restauração testada
-  ([@euyuriadriel](https://x.com/euyuriadriel)). Faturamento: casos, cobrança, horas e fatura
-  ([@luizhfr9](https://x.com/luizhfr9)). Clientes com CPF/CNPJ validados, ficha completa, filtros e correções no painel
-  ([@lucashfelix47](https://x.com/lucashfelix47)).
+ ([@euyuriadriel](https://x.com/euyuriadriel)). Faturamento: casos, cobrança, horas e fatura
+ ([@luizhfr9](https://x.com/luizhfr9)). Clientes com CPF/CNPJ validados, ficha completa, filtros e correções no painel
+ ([@lucashfelix47](https://x.com/lucashfelix47)).
 - **07/12/2026 · Painel e site.** Painel em React ligado à API, telas de honorários, documentos, auditoria e LGPD, e o site
-  do escritório com formulário e política de privacidade.
+ do escritório com formulário e política de privacidade.
 - **06/12/2026 · O desafio.** Às 8h51 saiu o post no X: um sistema inteiro para advogados, de graça, feito pela comunidade.
-  No mesmo dia chegou a API com Radar, processos pelo DataJud, intimações do DJEN, WhatsApp e equipe
-  ([@mastof](https://github.com/mastof)), e a landing de advocacia.
+ No mesmo dia chegou a API com Radar, processos pelo DataJud, intimações do DJEN, WhatsApp e equipe
+ ([@mastof](https://github.com/mastof)), e a landing de advocacia.
 
 ## Sobre
 
@@ -82,29 +82,29 @@ sempre.
 
 - **Radar:** o dia do escritório numa tela: prazos, audiências, intimações a ler, andamentos novos e o que está atrasado.
 - **Processos:** acompanhamento pelo DataJud (CNJ), intimações do DJEN, prazos contados com o calendário forense de cada
-  tribunal, cronograma do processo e acesso ao PJe pelo MNI.
+ tribunal, cronograma do processo e acesso ao PJe pelo MNI.
 - **Peças e petições:** editor de peças, modelos, legislação e jurisprudência, conferência de citações.
 - **Clientes:** ficha completa, CPF/CNPJ validados (inclusive o CNPJ alfanumérico), leads e campanhas.
 - **WhatsApp:** caixa de atendimento por setores, vários números, fila, notas internas, respostas rápidas e o Assistente
-  Virtual (opcional).
+ Virtual (opcional).
 - **Agenda:** semana em grade de horas, audiências, perícias e lembretes ao cliente.
 - **Financeiro:** contratos e recebimentos, horas, despesas, faturas e relatórios.
 - **Equipe:** cargos com permissão por módulo, chat da equipe e notificações.
 - **Site do escritório:** landing pronta dentro das regras da OAB (Provimento 205/2021), editada pelo painel.
 
 <table>
-  <tr>
-    <td><img src="painel/previas/02-processos.jpg" alt="Processos"></td>
-    <td><img src="painel/previas/04-whatsapp.jpg" alt="WhatsApp"></td>
-  </tr>
-  <tr>
-    <td><img src="painel/previas/05-agenda.jpg" alt="Agenda"></td>
-    <td><img src="painel/previas/06-financeiro.jpg" alt="Financeiro"></td>
-  </tr>
-  <tr>
-    <td><img src="painel/previas/03-clientes.jpg" alt="Clientes"></td>
-    <td><img src="painel/previas/07-entrada.jpg" alt="Entrada"></td>
-  </tr>
+ <tr>
+ <td><img src="painel/previas/02-processos.jpg" alt="Processos"></td>
+ <td><img src="painel/previas/04-whatsapp.jpg" alt="WhatsApp"></td>
+ </tr>
+ <tr>
+ <td><img src="painel/previas/05-agenda.jpg" alt="Agenda"></td>
+ <td><img src="painel/previas/06-financeiro.jpg" alt="Financeiro"></td>
+ </tr>
+ <tr>
+ <td><img src="painel/previas/03-clientes.jpg" alt="Clientes"></td>
+ <td><img src="painel/previas/07-entrada.jpg" alt="Entrada"></td>
+ </tr>
 </table>
 
 ## WhatsApp
@@ -151,7 +151,7 @@ O passo a passo completo está no **[INSTALAR.md](./INSTALAR.md)**:
 ### Como atualizar
 
 ```bash
-cd api && npm run backup     # backup antes de tudo
+cd api && npm run backup # backup antes de tudo
 git pull
 cd api && npm ci
 cd ../painel && npm ci && npm run build
@@ -165,7 +165,7 @@ Na primeira vez que abre, o painel mostra o passo a passo, e a criação da cont
 1. **Escritório**, **Você** e **Acesso:** os dados do escritório e a conta do responsável, com e-mail e senha forte.
 2. **Quem fez o Rito:** o pedágio, com o botão de seguir a galera.
 3. **Revisar** e entrar. Depois disso, o cadastro público se fecha; a equipe você cadastra em **Escritório › Equipe**,
-   cada um com o seu cargo.
+ cada um com o seu cargo.
 
 Para ver o sistema cheio de dados de exemplo no computador: `npm run seed`, na pasta `api`.
 
@@ -194,26 +194,26 @@ Na pasta **`painel/`**:
 ## Estrutura do projeto
 
 ```text
-api/              API em Node.js, migrações do banco, integrações e testes
-api/migracoes/    Evolução do banco, uma migração por arquivo
-api/src/          Regras de negócio: radar, processos, WhatsApp, peças, financeiro...
-api/testes/       Testes automatizados (node --test)
-painel/           Painel em React
-painel/src/ui/    Kit visual do painel (componentes e cores)
-landing/          Site do escritório
-marca/            Símbolo, mascote e cores
+api/ API em Node.js, migrações do banco, integrações e testes
+api/migracoes/ Evolução do banco, uma migração por arquivo
+api/src/ Regras de negócio: radar, processos, WhatsApp, peças, financeiro...
+api/testes/ Testes automatizados (node --test)
+painel/ Painel em React
+painel/src/ui/ Kit visual do painel (componentes e cores)
+landing/ Site do escritório
+marca/ Símbolo, mascote e cores
 ```
 
 ## Dados e segurança
 
 - **Cada escritório isolado no banco:** Row Level Security no PostgreSQL. A aplicação roda com um papel sem privilégios e
-  se recusa a subir se o usuário do banco passar por cima da RLS.
+ se recusa a subir se o usuário do banco passar por cima da RLS.
 - **Permissão no servidor:** esconder um menu no painel é só conveniência; quem decide o que cada cargo vê e faz é a API.
 - **Segredos cifrados:** chaves de API guardadas pelo painel ficam cifradas com a `RITO_CHAVE_SEGREDOS`.
 - **Backup cifrado** (AES-256-GCM) do banco e dos documentos, com conferência de cada arquivo na restauração.
 - **LGPD e auditoria:** registro de quem fez o quê e ficha completa do cliente para entregar a ele, só para quem tem o cargo.
 - **Não publique** `.env`, a pasta do banco local, os documentos privados, sessões do WhatsApp nem prints com dados de
-  clientes em commits, issues ou PRs.
+ clientes em commits, issues ou PRs.
 
 ### Segurança testada
 
@@ -255,22 +255,22 @@ Os testes garantem o **código**. O **servidor** é com você:
 1. **Mantenha o Node.js e o sistema atualizados.**
 2. **Use HTTPS com domínio** e senha forte na conta do responsável.
 3. **Feche as portas** que não precisam ficar abertas: deixe só a 443 (e a do SSH, de preferência com chave). Atrás
-   do Cloudflare, a 443 fica aberta só para os endereços dele (passo a passo no [INSTALAR.md](./INSTALAR.md)).
+ do Cloudflare, a 443 fica aberta só para os endereços dele (passo a passo no [INSTALAR.md](./INSTALAR.md)).
 4. **Faça backup todo dia** e guarde a `RITO_CHAVE_BACKUP` fora do servidor.
 
 **No Cloudflare**, ligue também:
 
 - **SSL/TLS:** **Sempre usar HTTPS** e TLS mínimo **1.2**.
 - **Segurança › WAF › Regras gerenciadas:** deixe a regra grátis do Cloudflare ligada. No nosso teste ela barrou o
-  Log4Shell sozinha.
+ Log4Shell sozinha.
 - **Verificação de integridade do navegador** ligada. No nosso teste ela barrou o sqlmap.
 - **Limite de taxa** (o plano grátis dá 1 regra): no caminho `/api/auth/entrar`, até **10 pedidos em 10 segundos por
-  IP**, senão bloqueia. Soma com o limite que o Rito já tem.
+ IP**, senão bloqueia. Soma com o limite que o Rito já tem.
 - **Não ligue o Bot Fight Mode:** ele pode barrar o webhook da Meta (WhatsApp) e o coletor, e no plano grátis não dá
-  para abrir exceção.
+ para abrir exceção.
 - **IP real de quem acessa:** faça o ajuste do Cloudflare que está no [INSTALAR.md](./INSTALAR.md) (`TRUST_PROXY=2` e,
-  na VPS, os endereços do Cloudflare no Caddy). Sem ele, uma pessoa sozinha trava o login do escritório inteiro.
-  Testamos com e sem o ajuste.
+ na VPS, os endereços do Cloudflare no Caddy). Sem ele, uma pessoa sozinha trava o login do escritório inteiro.
+ Testamos com e sem o ajuste.
 
 Não sabe fazer? **Chame um profissional de infraestrutura ou segurança.** Dado de cliente de advocacia é sigiloso.
 
@@ -294,14 +294,14 @@ no X, em 06/12/2026, e foi construído pela comunidade.
 
 - [@mastof](https://github.com/mastof): a API do Rito (Radar, DataJud, DJEN, WhatsApp e equipe) e o Assistente Virtual.
 - [@lucashfelix47](https://x.com/lucashfelix47) ([GitHub](https://github.com/lucashfelix47-cyber)): clientes com CPF/CNPJ
-  validados, ficha completa, filtros, correções no painel (modo noturno, celular, acessibilidade e landing) e o guia de 5 minutos.
+ validados, ficha completa, filtros, correções no painel (modo noturno, celular, acessibilidade e landing) e o guia de 5 minutos.
 - [@euyuriadriel](https://x.com/euyuriadriel) ([GitHub](https://github.com/xCONEx)): o backup cifrado com restauração testada.
 - [@luizhfr9](https://x.com/luizhfr9) ([GitHub](https://github.com/lzrbraeth-afk)): a API de faturamento: casos, cobrança,
-  horas e fatura.
+ horas e fatura.
 - [@alcymarjunior](https://x.com/alcymarjunior) ([GitHub](https://github.com/antoniomonteirojr)),
-  [@ulyssesvercosa](https://x.com/ulyssesvercosa), [@_Anderson_kl](https://x.com/_Anderson_kl),
-  [@FelipeMolenda](https://x.com/FelipeMolenda), [@Rakiidan](https://x.com/Rakiidan) e
-  [@cavalcareadv](https://x.com/cavalcareadv): a galera do desafio.
+ [@ulyssesvercosa](https://x.com/ulyssesvercosa), [@_Anderson_kl](https://x.com/_Anderson_kl),
+ [@FelipeMolenda](https://x.com/FelipeMolenda), [@Rakiidan](https://x.com/Rakiidan) e
+ [@cavalcareadv](https://x.com/cavalcareadv): a galera do desafio.
 
 ## Bugs e PRs
 
